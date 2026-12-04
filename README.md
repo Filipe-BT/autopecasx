@@ -1,4 +1,5 @@
-link do site: https://projeto-desenv-web-v1.vercel.app/
+Link do site: https://projeto-desenv-web-v1.vercel.app/
+Documentação/Arquitetura do projeto: https://docs.google.com/document/d/1xXZTjSMgIDV00fyACa1j-Xqf3mYofCFKyfNAPARNT4I/edit?usp=sharing
 
 # autoPeçasX — frontend
 
